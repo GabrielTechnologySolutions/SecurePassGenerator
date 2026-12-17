@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #121212;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background-color: #1f1f1f;
+    border-radius: 10px;
+    padding: 20px;
+    width: 80%;
+    max-width: 500px;
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.5);
+}
+
+h1 {
+    text-align: center;
+    color: #ff0033;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ff0033;
+    background-color: #333;
+    color: white;
+}
+
+button {
+    background-color: #ff0033;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #cc0022;
+}
+
+.result {
+    margin-top: 20px;
+    text-align: center;
+}
+
+#passwordOutput {
+    font-size: 1.5em;
+    color: #ff0033;
+    word-wrap: break-word;
+}
+
+/* Alinhamento das caixas de seleção (quadradinhos) */
+.checkbox-container {
+    display: block; /* Faz com que as caixas fiquem uma embaixo da outra */
+    margin-top: 10px;
+}
+
+.checkbox-container input {
+    margin-bottom: 10px; /* Espaçamento entre as caixas de seleção */
+    width: auto;
+    display: block; /* Faz com que cada checkbox ocupe uma linha separada */
+}

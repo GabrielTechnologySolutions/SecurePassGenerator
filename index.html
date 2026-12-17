@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecurePassGenerator - Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>SecurePassGenerator - Password Generator</h1>
+        <div class="form-group">
+            <label for="length">Password Length</label>
+            <input type="number" id="length" min="4" max="64" value="12">
+        </div>
+
+        <div class="form-group">
+            <label>Select Password Options:</label>
+            <div class="checkbox-container">
+                <input type="checkbox" id="useNumbers"> Numbers
+                <input type="checkbox" id="useUpperCase"> Uppercase Letters
+                <input type="checkbox" id="useLowerCase"> Lowercase Letters
+                <input type="checkbox" id="useSpecialChars"> Special Characters
+                <input type="checkbox" id="useMixed"> Mixed Password (letters + numbers)
+                <input type="checkbox" id="usePassphrase"> Passphrase Password (words)
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="charSet">Custom Character Set</label>
+            <input type="text" id="charSet" placeholder="Enter specific characters" />
+        </div>
+
+        <div class="form-group" id="phraseLanguageGroup" style="display: none;">
+            <label for="language">Select Language for Passphrase</label>
+            <select id="language">
+                <option value="en">English</option>
+                <option value="es">Spanish</option>
+                <option value="fr">French</option>
+                <option value="de">German</option>
+                <!-- Add more languages as needed -->
+            </select>
+        </div>
+
+        <button id="generateButton">Generate Password</button>
+
+        <div class="result">
+            <h2>Your Generated Password:</h2>
+            <p id="passwordOutput">Your password will appear here...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
